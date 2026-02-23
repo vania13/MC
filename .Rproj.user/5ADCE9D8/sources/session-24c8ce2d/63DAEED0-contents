@@ -1,0 +1,6 @@
+library(lattice)
+library(patchwork)
+library(ggplot2)
+library(openxlsx)
+nvidia <- read.csv("NVIDIA.csv", header = TRUE, sep = ",")
+wilshire <- read.csv("WFIVX.csv", header = TRUE, sep = ",")
